@@ -1,0 +1,2062 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Droguerie naturelle à Sion depuis 2013. Conseil en homéopathie, aromathérapie, phytothérapie et plus. 250+ plantes. Spagyrie sur mesure. Rue de la Dent-Blanche 8, 1950 Sion.">
+  <meta name="keywords" content="droguerie Sion, droguerie naturelle Sion, droguerie Valais, thérapies naturelles Sion, homéopathie Sion, herboristerie Sion, aromathérapie Valais, fleurs de Bach Sion, phytothérapie Sion, spagyrie Valais, plantes médicinales Sion">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Droguerie de Valère">
+  <meta name="geo.region" content="CH-VS">
+  <meta name="geo.placename" content="Sion, Valais">
+  <meta property="og:title" content="Droguerie de Valère - Thérapies naturelles &amp; conseil santé à Sion | Valais">
+  <meta property="og:description" content="Droguerie indépendante à Sion depuis 2013. Conseil personnalisé en homéopathie, herboristerie, aromathérapie et 11 thérapies naturelles. 250+ plantes médicinales.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.droguerie-valere.ch">
+  <meta property="og:locale" content="fr_CH">
+  <title>Droguerie de Valère - Thérapies naturelles &amp; conseil santé à Sion | Valais</title>
+  <link rel="canonical" href="https://www.droguerie-valere.ch">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Droguerie de Valère",
+    "description": "Droguerie naturelle à Sion depuis 2013. 11 thérapies naturelles, 250+ plantes médicinales, conseil personnalisé.",
+    "url": "https://www.droguerie-valere.ch",
+    "telephone": "+41273223889",
+    "email": "info@droguiste.net",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue de la Dent-Blanche 8",
+      "postalCode": "1950",
+      "addressLocality": "Sion",
+      "addressRegion": "Valais",
+      "addressCountry": "CH"
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"09:30","closes":"18:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"08:30","closes":"18:30"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:30","closes":"17:00"}
+    ],
+    "foundingDate": "2013",
+    "priceRange": "CHF"
+  }
+  </script>
+
+  <style>
+    /* ===== DESIGN TOKENS ===== */
+    :root {
+      --color-primary: #8B1A4A;
+      --color-primary-light: #B8306A;
+      --color-primary-dark: #5C0F30;
+      --color-primary-subtle: #F7E8EE;
+      --color-secondary: #4E7A3A;
+      --color-secondary-light: #6A9E52;
+      --color-secondary-dark: #325228;
+      --color-secondary-subtle: #EBF3E7;
+      --color-accent: #C17F3A;
+      --color-accent-light: #D9A05C;
+      --color-accent-dark: #8A5520;
+      --color-accent-subtle: #FBF2E6;
+      --color-bg: #FAF8F5;
+      --color-bg-warm: #F5F0E8;
+      --color-bg-section: #FFFFFF;
+      --color-bg-dark: #2A1F1A;
+      --color-text: #1A1210;
+      --color-text-secondary: #4A3B35;
+      --color-text-muted: #7A6A62;
+      --color-text-inverse: #FFFFFF;
+      --color-border: #E8DDD5;
+      --color-border-light: #F0EBE5;
+      --color-error: #C0392B;
+      --color-success: #2E7D32;
+      --color-footer-bg: #2A1F1A;
+      --color-footer-text: #D4C8C0;
+      --color-footer-link: #E8A0C0;
+      --font-heading: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-serif: 'Source Serif 4', Georgia, serif;
+      --fw-light: 300;
+      --fw-regular: 400;
+      --fw-medium: 500;
+      --fw-semibold: 600;
+      --fw-bold: 700;
+      --fw-extrabold: 800;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --radius-xl: 16px;
+      --radius-full: 9999px;
+      --shadow-card: 0 2px 8px -1px rgba(26,18,16,0.08);
+      --shadow-card-hover: 0 8px 20px -4px rgba(139,26,74,0.14);
+      --shadow-nav: 0 2px 12px rgba(26,18,16,0.08);
+      --focus-ring: 0 0 0 3px rgba(139,26,74,0.25);
+      --transition-base: all 150ms cubic-bezier(0.4,0,0.2,1);
+      --transition-slow: all 300ms cubic-bezier(0.4,0,0.2,1);
+      --nav-height: 72px;
+      --promo-height: 40px;
+      --container-max: 1200px;
+    }
+
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { cursor: pointer; font-family: inherit; border: none; background: none; }
+
+    /* ===== SKIP LINK ===== */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      background: var(--color-primary);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-md);
+      font-weight: var(--fw-semibold);
+      z-index: 9999;
+      transition: top 0.2s;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* ===== FOCUS STYLES ===== */
+    :focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring);
+      border-radius: var(--radius-sm);
+    }
+
+    /* ===== CONTAINER ===== */
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 1rem;
+    }
+    @media (min-width: 480px) { .container { padding-inline: 1.25rem; } }
+    @media (min-width: 768px) { .container { padding-inline: 1.5rem; } }
+    @media (min-width: 1024px) { .container { padding-inline: 2rem; } }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      color: var(--color-text);
+      line-height: 1.25;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.75rem); font-weight: var(--fw-extrabold); }
+    h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: var(--fw-bold); }
+    h3 { font-size: clamp(1.125rem, 2vw, 1.5rem); font-weight: var(--fw-semibold); }
+    h4 { font-size: 1.125rem; font-weight: var(--fw-semibold); }
+    p { color: var(--color-text-secondary); }
+
+    .section-label {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: var(--fw-semibold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-primary);
+      margin-bottom: 0.75rem;
+    }
+    .section-title { margin-bottom: 1rem; }
+    .section-subtitle {
+      color: var(--color-text-muted);
+      font-size: 1.0625rem;
+      max-width: 620px;
+    }
+    .section-header { margin-bottom: 3rem; }
+    .section-header.centered { text-align: center; }
+    .section-header.centered .section-subtitle { margin-inline: auto; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: var(--fw-semibold);
+      transition: var(--transition-base);
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--color-primary);
+      color: #fff;
+      box-shadow: 0 1px 3px rgba(139,26,74,0.25);
+    }
+    .btn-primary:hover {
+      background: #7A1440;
+      box-shadow: 0 4px 12px rgba(139,26,74,0.35);
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--color-primary);
+      border: 1.5px solid var(--color-primary);
+    }
+    .btn-secondary:hover {
+      background: var(--color-primary-subtle);
+      transform: translateY(-1px);
+    }
+    .btn-nature {
+      background: var(--color-secondary);
+      color: #fff;
+    }
+    .btn-nature:hover {
+      background: var(--color-secondary-dark);
+      transform: translateY(-1px);
+    }
+    .btn-white {
+      background: #fff;
+      color: var(--color-primary);
+      font-weight: var(--fw-semibold);
+    }
+    .btn-white:hover {
+      background: var(--color-primary-subtle);
+      transform: translateY(-1px);
+    }
+    .btn-outline-white {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.7);
+    }
+    .btn-outline-white:hover {
+      background: rgba(255,255,255,0.12);
+      border-color: #fff;
+    }
+    .btn-lg { padding: 1rem 2rem; font-size: 1rem; }
+
+    /* ===== PROMO BAR ===== */
+    .promo-bar {
+      background: var(--color-primary);
+      color: #fff;
+      text-align: center;
+      padding: 0.6rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: var(--fw-medium);
+      letter-spacing: 0.02em;
+    }
+    .promo-bar strong { font-weight: var(--fw-bold); }
+
+    /* ===== HEADER / NAV ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      box-shadow: var(--shadow-nav);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--nav-height);
+      gap: 1.5rem;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+    .nav-logo-mark {
+      width: 44px;
+      height: 44px;
+      background: var(--color-primary);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: var(--fw-extrabold);
+      flex-shrink: 0;
+    }
+    .nav-logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .nav-logo-name {
+      font-family: var(--font-heading);
+      font-size: 0.9375rem;
+      font-weight: var(--fw-bold);
+      color: var(--color-text);
+    }
+    .nav-logo-sub {
+      font-size: 0.6875rem;
+      font-weight: var(--fw-medium);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-primary);
+    }
+    .nav-menu {
+      display: none;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    @media (min-width: 1024px) { .nav-menu { display: flex; } }
+    .nav-item { position: relative; }
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.5rem 0.75rem;
+      font-size: 0.875rem;
+      font-weight: var(--fw-medium);
+      color: var(--color-text-secondary);
+      border-radius: var(--radius-md);
+      transition: var(--transition-base);
+      white-space: nowrap;
+    }
+    .nav-link:hover, .nav-link[aria-current="page"] {
+      color: var(--color-primary);
+      background: var(--color-primary-subtle);
+    }
+    .nav-link svg { width: 14px; height: 14px; flex-shrink: 0; transition: transform 0.2s; }
+    .nav-item:hover .nav-link svg { transform: rotate(180deg); }
+    .nav-dropdown {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      left: 0;
+      background: #fff;
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 10px 30px rgba(26,18,16,0.12);
+      padding: 0.5rem;
+      min-width: 220px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-8px);
+      transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+      z-index: 200;
+    }
+    .nav-item:hover .nav-dropdown,
+    .nav-item:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .nav-dropdown a {
+      display: block;
+      padding: 0.5rem 0.875rem;
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+      border-radius: var(--radius-md);
+      transition: var(--transition-base);
+    }
+    .nav-dropdown a:hover {
+      color: var(--color-primary);
+      background: var(--color-primary-subtle);
+    }
+    .nav-cta { margin-left: 0.5rem; }
+    .hamburger {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 0.5rem;
+      border-radius: var(--radius-md);
+      transition: var(--transition-base);
+    }
+    .hamburger:hover { background: var(--color-primary-subtle); }
+    @media (min-width: 1024px) { .hamburger { display: none; } }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--color-text);
+      border-radius: 2px;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: calc(var(--nav-height) + var(--promo-height));
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #fff;
+      overflow-y: auto;
+      z-index: 99;
+      padding: 1.5rem 1rem 2rem;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      display: block;
+      padding: 0.875rem 1rem;
+      font-size: 1rem;
+      font-weight: var(--fw-medium);
+      color: var(--color-text);
+      border-radius: var(--radius-md);
+      transition: var(--transition-base);
+    }
+    .mobile-menu a:hover {
+      background: var(--color-primary-subtle);
+      color: var(--color-primary);
+    }
+    .mobile-menu-section { font-size: 0.75rem; font-weight: var(--fw-bold); letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-muted); padding: 1rem 1rem 0.25rem; }
+    .mobile-menu-divider { height: 1px; background: var(--color-border-light); margin: 0.5rem 0; }
+    .mobile-menu .btn { margin-top: 1rem; width: 100%; justify-content: center; }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: min(90vh, 700px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 50%, #9e2558 100%);
+    }
+    .hero-bg-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 20% 50%, rgba(78,122,58,0.2) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(193,127,58,0.15) 0%, transparent 40%),
+        radial-gradient(circle at 60% 80%, rgba(255,255,255,0.05) 0%, transparent 35%);
+      pointer-events: none;
+    }
+    .hero-botanical {
+      position: absolute;
+      right: -5%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: min(50%, 560px);
+      opacity: 0.08;
+      pointer-events: none;
+    }
+    .hero-botanical svg { width: 100%; height: auto; fill: #fff; }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 5rem 0 4rem;
+      max-width: 680px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: var(--radius-full);
+      padding: 0.375rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: var(--fw-semibold);
+      color: rgba(255,255,255,0.9);
+      letter-spacing: 0.04em;
+      margin-bottom: 1.5rem;
+    }
+    .hero-badge::before { content: ''; width: 6px; height: 6px; background: #6A9E52; border-radius: 50%; flex-shrink: 0; }
+    .hero h1 {
+      color: #fff;
+      margin-bottom: 1.25rem;
+      line-height: 1.1;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--color-accent-light);
+    }
+    .hero-subtitle {
+      font-size: clamp(1rem, 1.5vw, 1.1875rem);
+      color: rgba(255,255,255,0.82);
+      margin-bottom: 2.5rem;
+      line-height: 1.65;
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      animation: bounce-scroll 2s ease-in-out infinite;
+    }
+    .hero-scroll svg { width: 20px; height: 20px; }
+    @keyframes bounce-scroll {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(6px); }
+    }
+
+    /* ===== TRUST BAND ===== */
+    .trust-band {
+      background: #fff;
+      border-bottom: 1px solid var(--color-border-light);
+      padding: 3rem 0;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    @media (min-width: 480px) { .trust-grid { grid-template-columns: repeat(3, 1fr); } }
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.5rem;
+      padding: 1.5rem 1rem;
+      border-radius: var(--radius-lg);
+      transition: var(--transition-base);
+    }
+    .trust-item:hover { background: var(--color-bg); }
+    .trust-number {
+      font-family: var(--font-heading);
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-weight: var(--fw-extrabold);
+      color: var(--color-primary);
+      line-height: 1;
+    }
+    .trust-label {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: var(--fw-semibold);
+      color: var(--color-text);
+    }
+    .trust-desc { font-size: 0.875rem; color: var(--color-text-muted); }
+    .trust-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.5rem;
+    }
+    .trust-icon.bordeaux { background: var(--color-primary-subtle); color: var(--color-primary); }
+    .trust-icon.vert { background: var(--color-secondary-subtle); color: var(--color-secondary); }
+    .trust-icon.or { background: var(--color-accent-subtle); color: var(--color-accent); }
+    .trust-icon svg { width: 24px; height: 24px; }
+
+    /* ===== SECTION SHARED ===== */
+    .section { padding: 4rem 0; }
+    @media (min-width: 768px) { .section { padding: 5rem 0; } }
+    .section-alt { background: var(--color-bg); }
+    .section-white { background: #fff; }
+    .section-dark {
+      background: var(--color-bg-dark);
+      color: var(--color-text-inverse);
+    }
+    .section-dark h2, .section-dark h3 { color: #fff; }
+    .section-dark p { color: rgba(255,255,255,0.75); }
+    .section-dark .section-label { color: var(--color-accent-light); }
+
+    /* ===== THERAPIES GRID ===== */
+    .therapies-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    @media (min-width: 480px) { .therapies-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 768px) { .therapies-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 1024px) { .therapies-grid { grid-template-columns: repeat(4, 1fr); } }
+
+    .therapy-card {
+      background: #fff;
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.25s, transform 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .therapy-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-primary-light));
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+    .therapy-card:hover {
+      box-shadow: var(--shadow-card-hover);
+      transform: translateY(-3px);
+    }
+    .therapy-card:hover::before { opacity: 1; }
+    .therapy-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--color-primary-subtle);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+    .therapy-name {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: var(--fw-semibold);
+      color: var(--color-text);
+    }
+    .therapy-desc {
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      flex: 1;
+    }
+    .therapy-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      font-size: 0.8125rem;
+      font-weight: var(--fw-semibold);
+      color: var(--color-primary);
+      transition: gap 0.2s;
+    }
+    .therapy-link:hover { gap: 0.625rem; }
+    .therapy-link svg { width: 14px; height: 14px; }
+
+    /* ===== ABOUT ===== */
+    .about-grid {
+      display: grid;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (min-width: 768px) { .about-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1024px) { .about-grid { grid-template-columns: 5fr 4fr; gap: 5rem; } }
+    .about-text p { margin-bottom: 1.25rem; line-height: 1.75; }
+    .about-text p:last-child { margin-bottom: 0; }
+    .about-quote {
+      font-family: var(--font-serif);
+      font-size: 1.1875rem;
+      font-style: italic;
+      color: var(--color-primary);
+      border-left: 3px solid var(--color-primary);
+      padding-left: 1.25rem;
+      margin: 1.75rem 0;
+      line-height: 1.65;
+    }
+    .about-visual {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .about-image-main {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, var(--color-primary-subtle), var(--color-secondary-subtle));
+      position: relative;
+    }
+    .about-image-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .about-image-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      color: var(--color-primary);
+      font-size: 3rem;
+    }
+    .about-image-placeholder p {
+      font-size: 0.875rem;
+      font-weight: var(--fw-medium);
+      color: var(--color-text-muted);
+    }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    .about-stat {
+      background: var(--color-bg);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      text-align: center;
+    }
+    .about-stat-num {
+      font-family: var(--font-heading);
+      font-size: 1.875rem;
+      font-weight: var(--fw-extrabold);
+      color: var(--color-primary);
+    }
+    .about-stat-label {
+      font-size: 0.8125rem;
+      color: var(--color-text-muted);
+      font-weight: var(--fw-medium);
+    }
+
+    /* ===== PRODUCTS ===== */
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+    @media (min-width: 480px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .products-grid { grid-template-columns: repeat(4, 1fr); } }
+
+    .product-card {
+      background: #fff;
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.25s, transform 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card:hover {
+      box-shadow: var(--shadow-card-hover);
+      transform: translateY(-4px);
+    }
+    .product-image {
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      background: var(--color-bg-warm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 1rem;
+      transition: transform 0.35s;
+    }
+    .product-card:hover .product-image img { transform: scale(1.05); }
+    .product-body { padding: 1.25rem; flex: 1; display: flex; flex-direction: column; gap: 0.5rem; }
+    .product-category {
+      font-size: 0.6875rem;
+      font-weight: var(--fw-bold);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-secondary);
+    }
+    .product-name {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: var(--fw-semibold);
+      color: var(--color-text);
+    }
+    .product-desc { font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.5; flex: 1; }
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.25rem;
+      border-top: 1px solid var(--color-border-light);
+    }
+    .product-price {
+      font-family: var(--font-heading);
+      font-size: 1.125rem;
+      font-weight: var(--fw-bold);
+      color: var(--color-primary);
+    }
+    .product-format {
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+      margin-top: 0.125rem;
+    }
+    .product-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background: var(--color-primary-subtle);
+      color: var(--color-primary);
+      border-radius: var(--radius-md);
+      transition: var(--transition-base);
+      font-size: 1.25rem;
+    }
+    .product-btn:hover {
+      background: var(--color-primary);
+      color: #fff;
+    }
+
+    /* ===== INDICATIONS ===== */
+    .indications-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.875rem;
+    }
+    @media (min-width: 480px) { .indications-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 768px) { .indications-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 1024px) { .indications-grid { grid-template-columns: repeat(6, 1fr); } }
+
+    .indication-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.625rem;
+      padding: 1.25rem 0.75rem;
+      background: #fff;
+      border: 1.5px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, transform 0.2s;
+      text-decoration: none;
+    }
+    .indication-chip:hover {
+      border-color: var(--color-primary);
+      background: var(--color-primary-subtle);
+      transform: translateY(-2px);
+    }
+    .indication-emoji { font-size: 1.75rem; line-height: 1; }
+    .indication-text {
+      font-size: 0.8rem;
+      font-weight: var(--fw-semibold);
+      color: var(--color-text-secondary);
+      line-height: 1.3;
+    }
+
+    /* ===== COSMETIQUES ===== */
+    .cosmetiques-section {
+      background: linear-gradient(135deg, var(--color-secondary-dark) 0%, var(--color-secondary) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .cosmetiques-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 10% 90%, rgba(193,127,58,0.2) 0%, transparent 40%),
+        radial-gradient(circle at 90% 10%, rgba(255,255,255,0.05) 0%, transparent 35%);
+      pointer-events: none;
+    }
+    .cosmetiques-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (min-width: 768px) { .cosmetiques-inner { grid-template-columns: 3fr 2fr; } }
+    .cosmetiques-inner h2 { color: #fff; }
+    .cosmetiques-inner p { color: rgba(255,255,255,0.8); margin-bottom: 1.5rem; font-size: 1.0625rem; line-height: 1.7; }
+    .cosmetiques-features {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .cosmetiques-feature {
+      display: flex;
+      align-items: center;
+      gap: 0.875rem;
+      padding: 1rem 1.25rem;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(8px);
+    }
+    .cosmetiques-feature-icon {
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+    .cosmetiques-feature-text { color: #fff; font-size: 0.9375rem; font-weight: var(--fw-medium); }
+
+    /* ===== CONTACT ===== */
+    .contact-grid {
+      display: grid;
+      gap: 3rem;
+    }
+    @media (min-width: 768px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1024px) { .contact-grid { grid-template-columns: 5fr 4fr; gap: 4rem; } }
+
+    .contact-info { display: flex; flex-direction: column; gap: 2rem; }
+    .contact-block { display: flex; flex-direction: column; gap: 1rem; }
+    .contact-block-title {
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: var(--fw-bold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-primary);
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.875rem;
+    }
+    .contact-item-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--color-primary-subtle);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-primary);
+      flex-shrink: 0;
+    }
+    .contact-item-icon svg { width: 18px; height: 18px; }
+    .contact-item-content { display: flex; flex-direction: column; gap: 0.125rem; }
+    .contact-item-label {
+      font-size: 0.75rem;
+      font-weight: var(--fw-semibold);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-text-muted);
+    }
+    .contact-item-value {
+      font-size: 0.9375rem;
+      color: var(--color-text);
+      font-weight: var(--fw-medium);
+    }
+    .contact-item-value a { color: var(--color-primary); transition: opacity 0.15s; }
+    .contact-item-value a:hover { opacity: 0.75; }
+
+    .hours-table { display: flex; flex-direction: column; gap: 0.375rem; }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0.75rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+    }
+    .hours-row:nth-child(even) { background: var(--color-bg); }
+    .hours-day { font-weight: var(--fw-medium); color: var(--color-text-secondary); }
+    .hours-time { color: var(--color-text-muted); font-size: 0.875rem; }
+    .hours-closed { color: var(--color-text-muted); font-style: italic; }
+
+    .contact-form-wrapper { display: flex; flex-direction: column; gap: 1.5rem; }
+    .contact-form-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: var(--fw-bold);
+      color: var(--color-text);
+    }
+    .form-group { display: flex; flex-direction: column; gap: 0.375rem; }
+    .form-label {
+      font-size: 0.875rem;
+      font-weight: var(--fw-semibold);
+      color: var(--color-text-secondary);
+    }
+    .form-required { color: var(--color-primary); }
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      background: #fff;
+      border: 1.5px solid var(--color-border);
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      color: var(--color-text);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      appearance: none;
+    }
+    .form-input::placeholder, .form-textarea::placeholder { color: #A89890; }
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: var(--focus-ring);
+    }
+    .form-textarea { min-height: 140px; resize: vertical; }
+    .form-row {
+      display: grid;
+      gap: 1rem;
+    }
+    @media (min-width: 480px) { .form-row { grid-template-columns: 1fr 1fr; } }
+    .form-submit { margin-top: 0.5rem; }
+    .form-note { font-size: 0.8125rem; color: var(--color-text-muted); margin-top: 0.5rem; }
+
+    /* Map */
+    .map-container {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--color-border-light);
+      box-shadow: var(--shadow-card);
+      margin-top: 2rem;
+    }
+    .map-container iframe { display: block; width: 100%; height: 300px; border: none; }
+    @media (min-width: 768px) { .map-container iframe { height: 350px; } }
+
+    /* ===== FOOTER ===== */
+    .site-footer {
+      background: var(--color-footer-bg);
+      color: var(--color-footer-text);
+      padding: 4rem 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      gap: 2.5rem;
+    }
+    @media (min-width: 480px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1.5fr; } }
+
+    .footer-brand { display: flex; flex-direction: column; gap: 1.25rem; }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+    .footer-logo-mark {
+      width: 40px;
+      height: 40px;
+      background: var(--color-primary);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-family: var(--font-heading);
+      font-weight: var(--fw-extrabold);
+      font-size: 1.125rem;
+      flex-shrink: 0;
+    }
+    .footer-logo-text { color: #fff; font-family: var(--font-heading); font-weight: var(--fw-semibold); font-size: 0.9375rem; }
+    .footer-tagline { font-size: 0.875rem; line-height: 1.65; color: rgba(212,200,192,0.8); }
+    .footer-promo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(193,127,58,0.15);
+      border: 1px solid rgba(193,127,58,0.3);
+      border-radius: var(--radius-full);
+      padding: 0.375rem 0.875rem;
+      font-size: 0.8125rem;
+      color: var(--color-accent-light);
+      font-weight: var(--fw-medium);
+    }
+    .footer-col-title {
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: var(--fw-bold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-footer-link);
+      margin-bottom: 1rem;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-links a {
+      font-size: 0.875rem;
+      color: rgba(212,200,192,0.75);
+      transition: color 0.15s;
+      text-decoration: none;
+    }
+    .footer-links a:hover { color: #fff; }
+    .footer-contact-list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.625rem;
+      font-size: 0.875rem;
+      color: rgba(212,200,192,0.8);
+    }
+    .footer-contact-item svg { width: 16px; height: 16px; color: var(--color-footer-link); flex-shrink: 0; margin-top: 2px; }
+    .footer-contact-item a { color: var(--color-footer-link); }
+    .footer-contact-item a:hover { color: #fff; }
+    .footer-bottom {
+      margin-top: 3rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 1.25rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      align-items: center;
+      text-align: center;
+    }
+    @media (min-width: 768px) {
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+    .footer-bottom p { font-size: 0.8125rem; color: rgba(212,200,192,0.5); }
+    .footer-bottom-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      justify-content: center;
+    }
+    .footer-bottom-links a {
+      font-size: 0.8125rem;
+      color: rgba(212,200,192,0.5);
+      transition: color 0.15s;
+    }
+    .footer-bottom-links a:hover { color: #fff; }
+
+    /* ===== ANIMATIONS ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s cubic-bezier(0.25,0.46,0.45,0.94), transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .fade-in-delay-1 { transition-delay: 0.1s; }
+    .fade-in-delay-2 { transition-delay: 0.2s; }
+    .fade-in-delay-3 { transition-delay: 0.3s; }
+    .fade-in-delay-4 { transition-delay: 0.4s; }
+    .fade-in-delay-5 { transition-delay: 0.5s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fade-in { opacity: 1; transform: none; transition: none; }
+      * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+
+    /* ===== UTILITIES ===== */
+    .text-center { text-align: center; }
+    .mt-2 { margin-top: 0.5rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-6 { margin-top: 1.5rem; }
+    .mt-8 { margin-top: 2rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-full);
+      font-size: 0.75rem;
+      font-weight: var(--fw-semibold);
+    }
+    .badge-primary { background: var(--color-primary-subtle); color: var(--color-primary); }
+    .badge-nature { background: var(--color-secondary-subtle); color: var(--color-secondary-dark); }
+    .badge-accent { background: var(--color-accent-subtle); color: var(--color-accent-dark); }
+  </style>
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- Promo bar -->
+  <div class="promo-bar" role="banner" aria-label="Promotion en cours">
+    <strong>Livraison offerte</strong> dès CHF 80.- d'achat &nbsp;|&nbsp; Conseil personnalisé en boutique
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <nav class="nav-inner" role="navigation" aria-label="Navigation principale">
+        <a class="nav-logo" href="#" aria-label="Droguerie de Valère - Accueil">
+          <div class="nav-logo-mark" aria-hidden="true">DV</div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Droguerie de Valère</span>
+            <span class="nav-logo-sub">Sion &middot; Valais</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu" role="list">
+          <li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about" aria-haspopup="true">
+              La Droguerie
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href="#about" role="menuitem">Notre histoire</a>
+              <a href="#about" role="menuitem">Notre équipe</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#therapies" aria-haspopup="true">
+              Thérapies naturelles
+              <svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
+            </a>
+            <div class="nav-dropdown" role="menu">
+              <a href="#therapies" role="menuitem">Homéopathie</a>
+              <a href="#therapies" role="menuitem">Herboristerie</a>
+              <a href="#therapies" role="menuitem">Aromathérapie</a>
+              <a href="#therapies" role="menuitem">Phytothérapie</a>
+              <a href="#therapies" role="menuitem">Gemmothérapie</a>
+              <a href="#therapies" role="menuitem">Fleurs de Bach</a>
+              <a href="#therapies" role="menuitem">Sels de Schüssler</a>
+              <a href="#therapies" role="menuitem">Oligo-éléments</a>
+              <a href="#therapies" role="menuitem">Spagyrie Phylak</a>
+              <a href="#therapies" role="menuitem">Phyto-médicaments</a>
+              <a href="#therapies" role="menuitem">Diététique</a>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#produits">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="#indications">Par indication</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cosmetiques">Cosmétiques</a></li>
+          <li class="nav-item nav-cta">
+            <a class="btn btn-primary" href="#contact">Nous contacter</a>
+          </li>
+        </ul>
+
+        <button class="hamburger" id="hamburger-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Navigation mobile">
+      <p class="mobile-menu-section">Navigation</p>
+      <a href="#">Accueil</a>
+      <a href="#about">Notre histoire</a>
+      <a href="#therapies">Thérapies naturelles</a>
+      <a href="#produits">Produits phares</a>
+      <a href="#indications">Par indication</a>
+      <a href="#cosmetiques">Cosmétiques</a>
+      <div class="mobile-menu-divider"></div>
+      <p class="mobile-menu-section">Thérapies</p>
+      <a href="#therapies">Homéopathie</a>
+      <a href="#therapies">Herboristerie</a>
+      <a href="#therapies">Aromathérapie</a>
+      <a href="#therapies">Phytothérapie</a>
+      <a href="#therapies">Gemmothérapie</a>
+      <a href="#therapies">Fleurs de Bach</a>
+      <a href="#therapies">Sels de Schüssler</a>
+      <a href="#therapies">Oligo-éléments</a>
+      <a href="#therapies">Spagyrie Phylak</a>
+      <div class="mobile-menu-divider"></div>
+      <a class="btn btn-primary" href="#contact">Nous contacter</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Présentation Droguerie de Valère">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-botanical" aria-hidden="true">
+        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="200" cy="250" rx="60" ry="120" opacity="0.6"/>
+          <ellipse cx="200" cy="250" rx="120" ry="50" opacity="0.4"/>
+          <ellipse cx="140" cy="180" rx="50" ry="90" transform="rotate(-30 140 180)" opacity="0.5"/>
+          <ellipse cx="260" cy="180" rx="50" ry="90" transform="rotate(30 260 180)" opacity="0.5"/>
+          <ellipse cx="140" cy="320" rx="45" ry="80" transform="rotate(20 140 320)" opacity="0.4"/>
+          <ellipse cx="260" cy="320" rx="45" ry="80" transform="rotate(-20 260 320)" opacity="0.4"/>
+          <circle cx="200" cy="130" r="18" opacity="0.7"/>
+          <circle cx="150" cy="160" r="12" opacity="0.5"/>
+          <circle cx="250" cy="160" r="12" opacity="0.5"/>
+          <line x1="200" y1="130" x2="200" y2="400" stroke="white" stroke-width="3" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">Sion, Valais &middot; Depuis 2013</div>
+          <h1>Votre droguerie naturelle à <em>Sion</em>, depuis 2013</h1>
+          <p class="hero-subtitle">
+            Au pied de la colline de Valère, notre équipe de professionnels vous guide parmi plus de 250 plantes médicinales et 11 thérapies naturelles. Des solutions douces, des conseils vrais.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-white btn-lg" href="#therapies">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+              Découvrir nos thérapies
+            </a>
+            <a class="btn btn-outline-white btn-lg" href="#contact">Nous contacter</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BAND ===== -->
+    <section class="trust-band" aria-label="Chiffres clés">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item fade-in">
+            <div class="trust-icon bordeaux" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="trust-number">13</div>
+            <div class="trust-label">ans d'expertise</div>
+            <div class="trust-desc">Installés au cœur de Sion depuis février 2013</div>
+          </div>
+          <div class="trust-item fade-in fade-in-delay-2">
+            <div class="trust-icon vert" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="trust-number">11</div>
+            <div class="trust-label">thérapies naturelles</div>
+            <div class="trust-desc">Homéopathie, herboristerie, aromathérapie et plus</div>
+          </div>
+          <div class="trust-item fade-in fade-in-delay-4">
+            <div class="trust-icon or" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14"/></svg>
+            </div>
+            <div class="trust-number">250<sup style="font-size:0.5em">+</sup></div>
+            <div class="trust-label">plantes médicinales</div>
+            <div class="trust-desc">En vrac, en composition, sur mesure</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THERAPIES NATURELLES ===== -->
+    <section class="section section-alt" id="therapies" aria-labelledby="therapies-title">
+      <div class="container">
+        <div class="section-header centered fade-in">
+          <span class="section-label">Notre expertise</span>
+          <h2 class="section-title" id="therapies-title">Nos thérapies naturelles</h2>
+          <p class="section-subtitle">
+            Chaque tradition a ses vertus. Nos droguistes vous guident vers la solution la plus adaptée à votre profil et à vos besoins.
+          </p>
+        </div>
+        <div class="therapies-grid">
+          <article class="therapy-card fade-in">
+            <div class="therapy-icon" aria-hidden="true">🌿</div>
+            <h3 class="therapy-name">Homéopathie</h3>
+            <p class="therapy-desc">Par le principe du "semblable soigne le semblable", les dilutions homéopathiques stimulent les défenses naturelles de l'organisme. Doux, sans contre-indication, adapté à tous les âges.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/homeopathie-34.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-1">
+            <div class="therapy-icon" aria-hidden="true">🌱</div>
+            <h3 class="therapy-name">Herboristerie</h3>
+            <p class="therapy-desc">27 compositions de tisanes en formule propre et plus de 250 plantes médicinales en vrac ou en mélange. La phytothérapie sous sa forme la plus authentique, disponible directement à la droguerie.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/herboristerie-265.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-2">
+            <div class="therapy-icon" aria-hidden="true">💧</div>
+            <h3 class="therapy-name">Aromathérapie</h3>
+            <p class="therapy-desc">Les huiles essentielles, extraites par distillation des plantes aromatiques, offrent une puissance thérapeutique concentrée. En diffusion, en application ou en inhalation : l'aromathérapie agit sur le corps et l'esprit.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/aromatherapie-412.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-3">
+            <div class="therapy-icon" aria-hidden="true">🌾</div>
+            <h3 class="therapy-name">Phytothérapie</h3>
+            <p class="therapy-desc">La médecine par les plantes, codifiée et rigoureuse. Nous sélectionnons des extraits standardisés et des préparations de qualité pharmaceutique pour des effets fiables et documentés.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/phytotherapie-409.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-1">
+            <div class="therapy-icon" aria-hidden="true">🌳</div>
+            <h3 class="therapy-name">Gemmothérapie</h3>
+            <p class="therapy-desc">Issue des bourgeons et jeunes pousses, la gemmothérapie capture l'énergie germinative des plantes dans un macérat glycériné. Une thérapie de terrain, profonde et régénérante.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/gemmotherapie-38.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-2">
+            <div class="therapy-icon" aria-hidden="true">🌸</div>
+            <h3 class="therapy-name">Fleurs de Bach</h3>
+            <p class="therapy-desc">38 élixirs floraux pour harmoniser les états émotionnels et rééquilibrer le terrain psychique. Soignez le corps en passant par l'esprit, avec la douceur des fleurs de Bach.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/fleurs-bach-40.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-3">
+            <div class="therapy-icon" aria-hidden="true">🧂</div>
+            <h3 class="therapy-name">Sels de Schüssler</h3>
+            <p class="therapy-desc">La biochimie du Dr Schüssler repose sur l'apport de 12 sels minéraux essentiels pour restaurer l'équilibre cellulaire. Simple, sûr et efficace pour soutenir les fonctions vitales au quotidien.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/sels-schussler-49.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-1">
+            <div class="therapy-icon" aria-hidden="true">⚗️</div>
+            <h3 class="therapy-name">Oligo-éléments</h3>
+            <p class="therapy-desc">Cuivre, zinc, manganèse, sélénium... Ces micronutriments catalysent les réactions métaboliques indispensables à votre santé. Nos droguistes vous aident à identifier et combler les manques.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/oligo-elements-50.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-2">
+            <div class="therapy-icon" aria-hidden="true">🔮</div>
+            <h3 class="therapy-name">Spagyrie Phylak</h3>
+            <p class="therapy-desc">Héritière des recherches alchimiques de Paracelse, la spagyrie détoxifie et potentialise les extraits de plantes. Nous proposons des mélanges <strong style="font-weight:600;color:var(--color-text)">personnalisés</strong> sur la base d'une évaluation complète de vos symptômes.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/spagyrie-phylak-252.html" target="_blank" rel="noopener">
+              Commander un élixir
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-3">
+            <div class="therapy-icon" aria-hidden="true">💊</div>
+            <h3 class="therapy-name">Phyto-médicaments</h3>
+            <p class="therapy-desc">Des préparations à base de plantes bénéficiant d'une autorisation de mise sur le marché, à l'efficacité cliniquement reconnue. La rigueur du médicament, la douceur de la plante.</p>
+            <a class="therapy-link" href="https://www.droguerie-valere.ch/fr/phyto-medicaments-635.html" target="_blank" rel="noopener">
+              En savoir plus
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+          <article class="therapy-card fade-in fade-in-delay-1">
+            <div class="therapy-icon" aria-hidden="true">🥗</div>
+            <h3 class="therapy-name">Diététique</h3>
+            <p class="therapy-desc">Nutrition naturelle et compléments alimentaires pour soutenir votre vitalité au quotidien. Nous sélectionnons des produits de qualité adaptés à vos objectifs de santé et de bien-être.</p>
+            <a class="therapy-link" href="#contact">
+              Nous consulter
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section section-white" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text fade-in">
+            <span class="section-label">Notre histoire</span>
+            <h2 class="section-title" id="about-title">Une droguerie ancrée dans le cœur de Sion</h2>
+            <p>
+              Depuis février 2013, la Droguerie de Valère est installée au pied de la colline qui porte son nom, sous le regard bienveillant de Notre-Dame de Valère. En plein centre de Sion, notre boutique est devenue un repère pour ceux qui cherchent à prendre soin d'eux autrement.
+            </p>
+            <blockquote class="about-quote">
+              "Un conseil juste, donné par un professionnel qui prend le temps d'écouter, vaut mieux qu'un remède pris à l'aveugle."
+            </blockquote>
+            <p>
+              Ce qui nous anime ? L'idée qu'un conseil juste, donné par un professionnel qui prend le temps d'écouter, vaut mieux qu'un remède pris à l'aveugle. Notre équipe de droguistes formés conjugue rigueur scientifique et approche globale de la santé : le corps, l'esprit, l'alimentation, l'environnement.
+            </p>
+            <p>
+              Au fil des années, nous avons bâti un assortiment exigeant — plus de 250 plantes médicinales, 11 thérapies naturelles, des cosmétiques suisses de haute qualité et les produits du quotidien que vous connaissez. Tout ce dont vous avez besoin, rassemblé en un seul lieu de confiance.
+            </p>
+            <div class="mt-6">
+              <span class="badge badge-primary">Droguerie indépendante</span>
+              &nbsp;
+              <span class="badge badge-nature">Équipe professionnelle</span>
+              &nbsp;
+              <span class="badge badge-accent">Produits suisses</span>
+            </div>
+          </div>
+          <div class="about-visual fade-in fade-in-delay-2">
+            <div class="about-image-main" role="img" aria-label="Intérieur de la Droguerie de Valère à Sion">
+              <img
+                src="https://www.droguerie-valere.ch/data/images/slider/int/sliderint1.jpg"
+                alt="Vue intérieure de la Droguerie de Valère, Sion"
+                loading="lazy"
+                width="560"
+                height="420"
+                onerror="this.style.display='none';this.parentElement.querySelector('.about-image-placeholder').style.display='flex';"
+              >
+              <div class="about-image-placeholder" style="display:none;" aria-hidden="true">
+                <span style="font-size:3rem;">🌿</span>
+                <p>Droguerie de Valère · Sion</p>
+              </div>
+            </div>
+            <div class="about-stats">
+              <div class="about-stat">
+                <div class="about-stat-num">2013</div>
+                <div class="about-stat-label">Année de fondation</div>
+              </div>
+              <div class="about-stat">
+                <div class="about-stat-num">11</div>
+                <div class="about-stat-label">Thérapies naturelles</div>
+              </div>
+              <div class="about-stat">
+                <div class="about-stat-num">250+</div>
+                <div class="about-stat-label">Plantes médicinales</div>
+              </div>
+              <div class="about-stat">
+                <div class="about-stat-num">27</div>
+                <div class="about-stat-label">Tisanes en formule propre</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUITS PHARES ===== -->
+    <section class="section section-alt" id="produits" aria-labelledby="produits-title">
+      <div class="container">
+        <div class="section-header centered fade-in">
+          <span class="section-label">Sélection de la maison</span>
+          <h2 class="section-title" id="produits-title">Nos coups de cœur du moment</h2>
+          <p class="section-subtitle">Une sélection de produits recommandés par notre équipe pour leur qualité et leur efficacité.</p>
+        </div>
+        <div class="products-grid">
+          <article class="product-card fade-in">
+            <div class="product-image">
+              <img
+                src="https://www.droguerie-valere.ch/data/images/accroches/produits/gouttes/Dormalin-100ml.jpg"
+                alt="Dormalin gouttes pour le sommeil 100ml"
+                loading="lazy"
+                width="300"
+                height="225"
+              >
+            </div>
+            <div class="product-body">
+              <span class="product-category">Sommeil &amp; nerfs</span>
+              <h3 class="product-name">Dormalin</h3>
+              <p class="product-desc">Un complexe naturel en gouttes pour retrouver un sommeil serein, sans accoutumance. Idéal en cas de stress, d'insomnie légère ou de tensions nerveuses.</p>
+            </div>
+            <div class="product-footer">
+              <div>
+                <div class="product-price">CHF 29.50</div>
+                <div class="product-format">100 ml</div>
+              </div>
+              <a class="product-btn" href="https://www.droguerie-valere.ch/fr/dormalin-153.html" target="_blank" rel="noopener" aria-label="Voir le produit Dormalin">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card fade-in fade-in-delay-1">
+            <div class="product-image">
+              <img
+                src="https://www.droguerie-valere.ch/data/images/accroches/produits/Aroma/Baumeessentieljpeg.jpg"
+                alt="Baume essentiel aux huiles essentielles 100ml"
+                loading="lazy"
+                width="300"
+                height="225"
+              >
+            </div>
+            <div class="product-body">
+              <span class="product-category">Aromathérapie</span>
+              <h3 class="product-name">Baume essentiel</h3>
+              <p class="product-desc">Un baume aux huiles essentielles soigneusement choisies pour soulager tensions musculaires et douleurs localisées. Efficacité directe, texture fondante.</p>
+            </div>
+            <div class="product-footer">
+              <div>
+                <div class="product-price">CHF 26.90</div>
+                <div class="product-format">100 ml</div>
+              </div>
+              <a class="product-btn" href="https://www.droguerie-valere.ch/fr/baume-essentiel-1179.html" target="_blank" rel="noopener" aria-label="Voir le produit Baume essentiel">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card fade-in fade-in-delay-2">
+            <div class="product-image">
+              <img
+                src="https://www.droguerie-valere.ch/data/images/accroches/Rhodiolajpeg.jpg"
+                alt="Rhodiola Rosea gélules adaptogène 100 gélules"
+                loading="lazy"
+                width="300"
+                height="225"
+              >
+            </div>
+            <div class="product-body">
+              <span class="product-category">Vitalité &amp; stress</span>
+              <h3 class="product-name">Rhodiola Rosea</h3>
+              <p class="product-desc">Adaptogène naturel par excellence, la Rhodiola soutient la résistance au stress, la concentration et la vitalité. Un allié précieux en période de surcharge physique ou mentale.</p>
+            </div>
+            <div class="product-footer">
+              <div>
+                <div class="product-price">CHF 32.80</div>
+                <div class="product-format">100 gélules</div>
+              </div>
+              <a class="product-btn" href="https://www.droguerie-valere.ch/fr/rhodiola-rosea-gelules-213.html" target="_blank" rel="noopener" aria-label="Voir le produit Rhodiola Rosea">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card fade-in fade-in-delay-3">
+            <div class="product-image">
+              <img
+                src="https://www.droguerie-valere.ch/data/images/accroches/produits/gelules/HarpagoJPEG.jpg"
+                alt="Harpagophytum comprimés anti-inflammatoire articulaire 100 comprimés"
+                loading="lazy"
+                width="300"
+                height="225"
+              >
+            </div>
+            <div class="product-body">
+              <span class="product-category">Articulations</span>
+              <h3 class="product-name">Harpagophytum</h3>
+              <p class="product-desc">La "griffe du diable", plante africaine reconnue pour son action anti-inflammatoire sur les articulations. Une aide naturelle en cas de douleurs rhumatismales ou d'arthrose.</p>
+            </div>
+            <div class="product-footer">
+              <div>
+                <div class="product-price">CHF 42.80</div>
+                <div class="product-format">100 comprimés</div>
+              </div>
+              <a class="product-btn" href="https://www.droguerie-valere.ch/fr/harpagophytum-comprimes-198.html" target="_blank" rel="noopener" aria-label="Voir le produit Harpagophytum">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="text-center mt-8">
+          <a class="btn btn-secondary" href="https://www.droguerie-valere.ch/fr/produits-droguerie-3.html" target="_blank" rel="noopener">
+            Voir tous nos produits
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INDICATIONS ===== -->
+    <section class="section section-white" id="indications" aria-labelledby="indications-title">
+      <div class="container">
+        <div class="section-header centered fade-in">
+          <span class="section-label">Par symptôme</span>
+          <h2 class="section-title" id="indications-title">Trouvez la solution selon votre besoin</h2>
+          <p class="section-subtitle">Nos droguistes organisent leur expertise autour de vos préoccupations de santé concrètes.</p>
+        </div>
+        <div class="indications-grid" role="list">
+          <a class="indication-chip fade-in" href="https://www.droguerie-valere.ch/fr/coeur-circulation-394.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">❤️</span>
+            <span class="indication-text">Cœur et circulation</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-1" href="https://www.droguerie-valere.ch/fr/fortifiant-396.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">⚡</span>
+            <span class="indication-text">Fortifiant et vitalité</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-2" href="https://www.droguerie-valere.ch/fr/infection-immunite-397.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">🛡️</span>
+            <span class="indication-text">Infection et immunité</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-3" href="https://www.droguerie-valere.ch/fr/metabolisme-398.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">🔥</span>
+            <span class="indication-text">Métabolisme</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-4" href="https://www.droguerie-valere.ch/fr/peau-allergie-cheveux-399.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">🌸</span>
+            <span class="indication-text">Peau, allergies, cheveux</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-5" href="https://www.droguerie-valere.ch/fr/regime-401.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">⚖️</span>
+            <span class="indication-text">Régime et poids</span>
+          </a>
+          <a class="indication-chip fade-in" href="https://www.droguerie-valere.ch/fr/reins-vessie-402.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">💧</span>
+            <span class="indication-text">Reins et vessie</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-1" href="https://www.droguerie-valere.ch/fr/sommeil-nerfs-403.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">🌙</span>
+            <span class="indication-text">Sommeil et nerfs</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-2" href="https://www.droguerie-valere.ch/fr/systeme-gastro-intestinal-404.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">🌿</span>
+            <span class="indication-text">Système gastro-intestinal</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-3" href="https://www.droguerie-valere.ch/fr/systeme-hormonal-405.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">⚗️</span>
+            <span class="indication-text">Système hormonal</span>
+          </a>
+          <a class="indication-chip fade-in fade-in-delay-4" href="https://www.droguerie-valere.ch/fr/systeme-locomoteur-400.html" target="_blank" rel="noopener" role="listitem">
+            <span class="indication-emoji" aria-hidden="true">🦴</span>
+            <span class="indication-text">Système locomoteur</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COSMETIQUES ===== -->
+    <section class="section cosmetiques-section" id="cosmetiques" aria-labelledby="cosmetiques-title">
+      <div class="container">
+        <div class="cosmetiques-inner">
+          <div class="fade-in">
+            <span class="section-label" style="color: rgba(255,255,255,0.6); letter-spacing: 0.1em;">Beauté naturelle</span>
+            <h2 class="section-title" id="cosmetiques-title" style="color:#fff; margin-bottom: 1rem;">Cosmétiques suisses et produits de droguerie</h2>
+            <p>
+              En complément de nos thérapies naturelles, vous trouverez à la Droguerie de Valère une sélection de produits cosmétiques suisses de haute qualité, ainsi que tous les produits de droguerie du quotidien — ménagers, chimiques et agro-chimiques. Une adresse unique pour tous vos besoins.
+            </p>
+            <a class="btn btn-white" href="https://www.droguerie-valere.ch/fr/produits-cosmetiques-582.html" target="_blank" rel="noopener">
+              Voir nos produits cosmétiques
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="cosmetiques-features fade-in fade-in-delay-2">
+            <div class="cosmetiques-feature">
+              <span class="cosmetiques-feature-icon" aria-hidden="true">🇨🇭</span>
+              <span class="cosmetiques-feature-text">Marques suisses de haute qualité</span>
+            </div>
+            <div class="cosmetiques-feature">
+              <span class="cosmetiques-feature-icon" aria-hidden="true">🌱</span>
+              <span class="cosmetiques-feature-text">Formules naturelles et respectueuses</span>
+            </div>
+            <div class="cosmetiques-feature">
+              <span class="cosmetiques-feature-icon" aria-hidden="true">👤</span>
+              <span class="cosmetiques-feature-text">Conseil personnalisé selon votre type de peau</span>
+            </div>
+            <div class="cosmetiques-feature">
+              <span class="cosmetiques-feature-icon" aria-hidden="true">🏠</span>
+              <span class="cosmetiques-feature-text">Produits ménagers et agro-chimiques</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-label">Contactez-nous</span>
+          <h2 class="section-title" id="contact-title">Besoin d'un conseil personnalisé ?</h2>
+          <p class="section-subtitle">
+            Chaque situation est unique. Nos droguistes prennent le temps de vous écouter et de vous orienter vers la solution la plus adaptée. N'hésitez pas à passer en boutique ou à nous contacter directement.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <!-- Formulaire -->
+          <div class="contact-form-wrapper fade-in">
+            <h3 class="contact-form-title">Nous écrire</h3>
+            <form
+              action="https://formspree.io/f/poubellelc66@gmail.com"
+              method="POST"
+              aria-label="Formulaire de contact"
+              id="contact-form"
+            >
+              <div style="display:flex;flex-direction:column;gap:1rem;">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="prenom">Prénom <span class="form-required" aria-hidden="true">*</span></label>
+                    <input class="form-input" type="text" id="prenom" name="prenom" required placeholder="Sophie" autocomplete="given-name">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="nom">Nom <span class="form-required" aria-hidden="true">*</span></label>
+                    <input class="form-input" type="text" id="nom" name="nom" required placeholder="Dupont" autocomplete="family-name">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="email">Email <span class="form-required" aria-hidden="true">*</span></label>
+                  <input class="form-input" type="email" id="email" name="email" required placeholder="sophie@example.ch" autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="telephone">Téléphone</label>
+                  <input class="form-input" type="tel" id="telephone" name="telephone" placeholder="027 000 00 00" autocomplete="tel">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="sujet">Sujet <span class="form-required" aria-hidden="true">*</span></label>
+                  <select class="form-select" id="sujet" name="sujet" required>
+                    <option value="" disabled selected>Choisissez un sujet</option>
+                    <option value="conseil">Demande de conseil</option>
+                    <option value="spagyrie">Élixir spagyrique sur mesure</option>
+                    <option value="produit">Renseignement produit</option>
+                    <option value="commande">Commande</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="message">Message <span class="form-required" aria-hidden="true">*</span></label>
+                  <textarea class="form-textarea" id="message" name="message" required placeholder="Décrivez votre demande, vos symptômes ou votre question..."></textarea>
+                </div>
+                <div class="form-submit">
+                  <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    Envoyer le message
+                  </button>
+                  <p class="form-note">* Champs obligatoires. Réponse sous 24-48h ouvrables.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Infos de contact -->
+          <div class="contact-info fade-in fade-in-delay-2">
+            <div class="contact-block">
+              <p class="contact-block-title">Adresse</p>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-item-content">
+                  <span class="contact-item-label">Droguerie de Valère</span>
+                  <address class="contact-item-value" style="font-style:normal;">
+                    Rue de la Dent-Blanche 8<br>
+                    CH-1950 Sion, Suisse
+                  </address>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-block-title">Téléphone &amp; Email</p>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 14 19.79 19.79 0 011.62 5.38 2 2 0 013.6 3.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 10a16 16 0 006.09 6.09l.98-.98a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+                </div>
+                <div class="contact-item-content">
+                  <span class="contact-item-label">Téléphone</span>
+                  <span class="contact-item-value"><a href="tel:+41273223889">027 322 38 89</a></span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                </div>
+                <div class="contact-item-content">
+                  <span class="contact-item-label">Fax</span>
+                  <span class="contact-item-value">027 322 54 89</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="contact-item-content">
+                  <span class="contact-item-label">Email</span>
+                  <span class="contact-item-value"><a href="mailto:info@droguiste.net">info@droguiste.net</a></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-block-title">Horaires d'ouverture</p>
+              <div class="hours-table" role="table" aria-label="Horaires d'ouverture">
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Lundi</span>
+                  <span class="hours-time" role="cell">9h30 – 18h30</span>
+                </div>
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Mardi</span>
+                  <span class="hours-time" role="cell">8h30 – 18h30</span>
+                </div>
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Mercredi</span>
+                  <span class="hours-time" role="cell">8h30 – 18h30</span>
+                </div>
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Jeudi</span>
+                  <span class="hours-time" role="cell">8h30 – 18h30</span>
+                </div>
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Vendredi</span>
+                  <span class="hours-time" role="cell">8h30 – 18h30</span>
+                </div>
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Samedi</span>
+                  <span class="hours-time" role="cell">8h30 – 17h00</span>
+                </div>
+                <div class="hours-row" role="row">
+                  <span class="hours-day" role="cell">Dimanche</span>
+                  <span class="hours-closed" role="cell">Fermé</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container">
+              <iframe
+                title="Carte OpenStreetMap — Droguerie de Valère, Rue de la Dent-Blanche 8, Sion"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=7.3500%2C46.2300%2C7.3700%2C46.2420&amp;layer=mapnik&amp;marker=46.2343%2C7.3601"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Carte de localisation de la Droguerie de Valère"
+              ></iframe>
+              <p style="padding:0.625rem 1rem;font-size:0.8125rem;color:var(--color-text-muted);border-top:1px solid var(--color-border-light);">
+                <a href="https://www.openstreetmap.org/?mlat=46.2343&amp;mlon=7.3601#map=16/46.2343/7.3601" target="_blank" rel="noopener" style="color:var(--color-primary);">Agrandir la carte</a>
+                &nbsp;&mdash;&nbsp;Rue de la Dent-Blanche 8, CH-1950 Sion
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a class="footer-logo" href="#" aria-label="Droguerie de Valère - retour en haut">
+            <div class="footer-logo-mark" aria-hidden="true">DV</div>
+            <span class="footer-logo-text">Droguerie de Valère</span>
+          </a>
+          <p class="footer-tagline">
+            L'expertise naturelle au cœur du Valais, depuis 2013. Votre droguiste vous conseille, les plantes font le reste.
+          </p>
+          <div class="footer-promo" aria-label="Promotion livraison">
+            🚚 Livraison offerte dès CHF 80.-
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div>
+          <p class="footer-col-title">La droguerie</p>
+          <ul class="footer-links">
+            <li><a href="#about">Notre histoire</a></li>
+            <li><a href="#about">Notre équipe</a></li>
+            <li><a href="#therapies">Thérapies naturelles</a></li>
+            <li><a href="#produits">Produits phares</a></li>
+            <li><a href="#cosmetiques">Cosmétiques</a></li>
+          </ul>
+        </div>
+
+        <!-- Thérapies -->
+        <div>
+          <p class="footer-col-title">Thérapies</p>
+          <ul class="footer-links">
+            <li><a href="https://www.droguerie-valere.ch/fr/homeopathie-34.html" target="_blank" rel="noopener">Homéopathie</a></li>
+            <li><a href="https://www.droguerie-valere.ch/fr/herboristerie-265.html" target="_blank" rel="noopener">Herboristerie</a></li>
+            <li><a href="https://www.droguerie-valere.ch/fr/aromatherapie-412.html" target="_blank" rel="noopener">Aromathérapie</a></li>
+            <li><a href="https://www.droguerie-valere.ch/fr/phytotherapie-409.html" target="_blank" rel="noopener">Phytothérapie</a></li>
+            <li><a href="https://www.droguerie-valere.ch/fr/gemmotherapie-38.html" target="_blank" rel="noopener">Gemmothérapie</a></li>
+            <li><a href="https://www.droguerie-valere.ch/fr/fleurs-bach-40.html" target="_blank" rel="noopener">Fleurs de Bach</a></li>
+            <li><a href="https://www.droguerie-valere.ch/fr/spagyrie-phylak-252.html" target="_blank" rel="noopener">Spagyrie Phylak</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <p class="footer-col-title">Contact</p>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <address style="font-style:normal;">Rue de la Dent-Blanche 8<br>CH-1950 Sion</address>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 14 19.79 19.79 0 011.62 5.38 2 2 0 013.6 3.18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 10a16 16 0 006.09 6.09l.98-.98a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.03z"/></svg>
+              <a href="tel:+41273223889">027 322 38 89</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@droguiste.net">info@droguiste.net</a>
+            </li>
+            <li class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Lun 9h30–18h30<br>Mar–Ven 8h30–18h30<br>Sam 8h30–17h00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Droguerie de Valère &mdash; Sion, Valais. Tous droits réservés.</p>
+        <nav class="footer-bottom-links" aria-label="Liens légaux">
+          <a href="https://www.droguerie-valere.ch/fr/conditions-generales-ventes-21.html" target="_blank" rel="noopener">Conditions de vente</a>
+          <a href="https://www.droguerie-valere.ch/fr/homepage/mentionslegales-view-1.html" target="_blank" rel="noopener">Mentions légales</a>
+          <a href="https://www.droguerie-valere.ch/fr/homepage/sitemap-view-1.html" target="_blank" rel="noopener">Plan du site</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // === HAMBURGER MENU ===
+    (function() {
+      var btn = document.getElementById('hamburger-btn');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function() {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('open', !expanded);
+        document.body.style.overflow = expanded ? '' : 'hidden';
+      });
+      // Close on link click
+      menu.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          btn.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('open');
+          document.body.style.overflow = '';
+        });
+      });
+      // Close on outside click
+      document.addEventListener('click', function(e) {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+          btn.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('open');
+          document.body.style.overflow = '';
+        }
+      });
+    })();
+
+    // === INTERSECTION OBSERVER — FADE IN ===
+    (function() {
+      if (!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.fade-in').forEach(function(el) {
+          el.classList.add('visible');
+        });
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.fade-in').forEach(function(el) {
+        observer.observe(el);
+      });
+    })();
+
+    // === STICKY HEADER — shadow on scroll ===
+    (function() {
+      var header = document.querySelector('.site-header');
+      if (!header) return;
+      var ticking = false;
+      window.addEventListener('scroll', function() {
+        if (!ticking) {
+          requestAnimationFrame(function() {
+            if (window.scrollY > 10) {
+              header.style.boxShadow = '0 4px 20px rgba(26,18,16,0.12)';
+            } else {
+              header.style.boxShadow = '0 2px 12px rgba(26,18,16,0.08)';
+            }
+            ticking = false;
+          });
+          ticking = true;
+        }
+      });
+    })();
+
+    // === CONTACT FORM — simple client-side feedback ===
+    (function() {
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+      form.addEventListener('submit', function(e) {
+        var btn = form.querySelector('button[type="submit"]');
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = 'Envoi en cours...';
+          setTimeout(function() {
+            btn.disabled = false;
+            btn.innerHTML = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg> Envoyer le message';
+          }, 5000);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
